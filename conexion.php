@@ -6,7 +6,7 @@
     $port = "port=5432";
     $dbname = "dbname=test_db_9vb8";
     $user = "user=test_db_9vb8_user";
-    $password = "8hRTQ4kMIjTVm17ppe17GoZpWafFDzao";
+    $password = "password=8hRTQ4kMIjTVm17ppe17GoZpWafFDzao";
 
     $db = pg_connect("$host $port $dbname $user $password");
 
